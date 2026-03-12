@@ -1,0 +1,38 @@
+{
+  "curriculum": {
+    "downloads": [
+      {
+        "title": "TERM-II Time Table",
+        "desc": "TERM-II Time Table (V-VIII CBSE )",
+        "file": "/Term2.jpeg",
+        "date": "1 March 2025"
+      },
+      {
+        "title": "TERM -II Time Table",
+        "desc": "TERM-II Time Table (VI-VIII State )",
+        "file": "/Term3.jpeg",
+        "date": "1 March 2025"
+      },
+      {
+        "title": "TERM -II Time Table",
+        "desc": "TERM -II Time Table (I -IV )",
+        "file": "/Term4.jpeg",
+        "date": "1 March 2025"
+      },
+      {
+        "title": "TERM -II Time Table",
+        "desc": "TERM -II Time Table (Nursery -UKG)",
+        "file": "/Term5.jpeg",
+        "date": "1 March 2025"
+      }
+    ]
+  },
+  "dashboard": {
+    "conclave": {
+      "heading": "Annual Parent-Teacher Conclave",
+      "date": "24 October",
+      "time": "09:00 AM - 04:00 PM",
+      "venue": "Main Auditorium"
+    }
+  }
+}
